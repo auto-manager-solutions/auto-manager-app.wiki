@@ -10,6 +10,8 @@
 
 ### CUSTOMER
 
+### SUPPLIER
+
 ### ADDRESS
 
 ### RECEIPT
@@ -23,6 +25,8 @@
 ### SALES_INVOICE_SAGE
 
 ### CUSTOMER_SAGE
+
+### SUPPLIER_SAGE
 
 ### RECEIPT_SAGE
 
