@@ -16,4 +16,14 @@
 
 ### PREPARATION
 
+# Sage Tables
+
+### PURCHASE_ORDER_SAGE
+
+### SALES_INVOICE_SAGE
+
+### CUSTOMER_SAGE
+
+### RECEIPT_SAGE
+
 
